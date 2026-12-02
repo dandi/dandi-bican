@@ -93,7 +93,7 @@
     if (!Object.hasOwn(SORTS, state.sort)) state.sort = "newest";
 
     const select = (key, label, opts) => `
-        <label><span class="md-visually-hidden">${label}</span>
+        <label class="bd-select"><span class="md-visually-hidden">${label}</span>
           <select data-key="${key}">${opts
             .map(([value, text]) => `<option value="${esc(value)}"${value && value === state[key] ? " selected" : ""}>${esc(text)}</option>`)
             .join("")}</select></label>`;
